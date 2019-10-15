@@ -1,18 +1,18 @@
 # Apache Spark:
 Apache Spark is a fast and general-purpose cluster computing system. It provides high-level APIs in Java, Scala, Python and R, and an optimized engine that supports general execution graphs. It also supports a rich set of higher-level tools including Spark SQL for SQL and structured data processing, MLlib for machine learning, GraphX for graph processing, and Spark Streaming.
 
-Installations:
+### Installations:
 1. Java 8 needs to be installed on native machine.
 2. Scala needs to be installed on Native machine.
 3. Intellij with Scala Plugin needs to be installed.
 4. sbt installation required.
 5. Spark shell needs to be installed (not required for ICP though)
 
-Limitations:
+### Limitations:
 1. Scala and apache-sparkcore dependencies are tightly coupled, any miss in the version will result in downloading dependecies error. 
 
 
-ICP Problems:
+## ICP Problems:
 
 1.Spark Programming: Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions. Present your use case in map reduce paradigm as shown below (for word count)
 
