@@ -48,4 +48,10 @@ output:
 ![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/out_group_Screenshot%20from%202019-10-15%2018-06-46.png)
 ![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/out_group_Screenshot%20from%202019-10-15%2018-06-53.png)
 ## 2. Secondary Sorting:   
-Secondary Sorting in Map ReduceSecondary sorting is used to sort the values in the reducer phase. Take any input of your interest and perform secondary sorting on it. 
+Secondary Sorting in Map ReduceSecondary sorting is used to sort the values in the reducer phase. Take any input of your interest and perform secondary sorting on it.  
+Algorithm:  
+inputs:  
+![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/in_secondary_Screenshot%20from%202019-10-15%2018-09-04.png)
+outputs:  
+![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/out_secondary_Screenshot%20from%202019-10-15%2018-09-16.png)  
+![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/out_secondary_Screenshot%20from%202019-10-15%2018-09-45.png)  
