@@ -22,7 +22,12 @@ Write a spark program with an interesting use case using text data as the input 
 This problem is about dealing the word count from the values from the input text file and then writing it to the output directory. 
 Algorithm:  
 Inputs:  
+![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/in_wordcount_Screenshot%20from%202019-10-15%2018-02-00.png)  
 output:  
+![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/out_wordcount_Screenshot%20from%202019-10-15%2017-58-22.png)  
+![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/out_wordcount_Screenshot%20from%202019-10-15%2017-59-01.png)  
+![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/out_wordcount_Screenshot%20from%202019-10-15%2017-59-08.png)
+
 * Inverted Index  
 Inverted Index problem is about mapping the words that are not in stopwords repetetion in each documents and the name of the document they are repeated in.
 Algorithm:  
