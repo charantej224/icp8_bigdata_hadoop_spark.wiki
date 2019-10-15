@@ -19,7 +19,7 @@ Apache Spark is a fast and general-purpose cluster computing system. It provides
 Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions. Present your use case in map reduce paradigm as shown below (for word count)
 
 ### * Word Count  
-This problem is about dealing the word count from the values from the input text file and then writing it to the output directory. 
+This problem is about dealing the word count from the values from the input text file and then writing it to the output directory.  
 Algorithm:  
 algorithm applies transformations like flatmap and map to do the mapper part adding 1 against all the words, which then uses transformation as reduceByKey to further reduce and do the count. Actions would be it saves files as text.  
 Inputs:  
@@ -30,9 +30,9 @@ output:
 ![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/out_wordcount_Screenshot%20from%202019-10-15%2017-59-08.png)
 
 ### * Inverted Index  
-Inverted Index problem is about mapping the words that are not in stopwords repetetion in each documents and the name of the document they are repeated in.
+Inverted Index problem is about mapping the words that are not in stopwords repetetion in each documents and the name of the document they are repeated in.  
 Algorithm:  
-algorithm reads the stop words and then applies filter to not count these stop words and then read the whole pages of the files and then map one against other to get the final word repetetions level in each file and then finally maps the word, repetetions and file name.
+algorithm reads the stop words and then applies filter to not count these stop words and then read the whole pages of the files and then map one against other to get the final word repetetions level in each file and then finally maps the word, repetetions and file name.  
 Inputs:  
 ![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/in_inverted_Screenshot%20from%202019-10-15%2018-02-47.png)  
 ![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/in_inverted_Screenshot%20from%202019-10-15%2018-02-55.png)  
@@ -40,8 +40,9 @@ output:
 ![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/out_inverted_Screenshot%20from%202019-10-15%2018-03-21.png)  
 
 ### * Grouping With Managers  
-Every manager would have reporting employees who would be grouped as with managers and then printed into output directory.
-Algorithm:  algorithm applies map to split out each key and value from the input read text file and then applies groupByKey to map the reporting employees to the managers.
+Every manager would have reporting employees who would be grouped as with managers and then printed into output directory.  
+Algorithm:  
+algorithm applies map to split out each key and value from the input read text file and then applies groupByKey to map the reporting employees to the managers.  
 Inputs:  
 ![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/in_group_Screenshot%20from%202019-10-15%2018-06-18.png)  
 ![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/in_group_Screenshot%20from%202019-10-15%2018-06-30.png)  
