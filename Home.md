@@ -21,8 +21,18 @@ Write a spark program with an interesting use case using text data as the input 
 * Word Count  
 This problem is about dealing the word count from the values from the input text file and then writing it to the output directory. 
 Algorithm:
+Inputs:
+output:
 * Inverted Index
+Inverted Index problem is about mapping the words that are not in stopwords repetetion in each documents and the name of the document they are repeated in.
+Algorithm:
+Inputs:
+output:
 * Grouping With Managers
+Every manager would have reporting employees who would be grouped as with managers and then printed into output directory.
+Algorithm:
+Inputs:
+output:
 
 ## 2. Secondary Sorting:  
 Secondary Sorting in Map ReduceSecondary sorting is used to sort the values in the reducer phase. Take any input of your interest and perform secondary sorting on it. 
