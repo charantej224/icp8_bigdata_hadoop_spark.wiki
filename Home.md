@@ -10,14 +10,19 @@ Apache Spark is a fast and general-purpose cluster computing system. It provides
 
 ### Limitations:
 * Scala and apache-sparkcore dependencies are tightly coupled, any miss in the version will result in downloading dependecies error. 
+* All the implementation for the ICPs are done reading the local file, not from HDFS.
 
 
 ## ICP Problems:
 
-1. Spark Programming: Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions. Present your use case in map reduce paradigm as shown below (for word count)
+## 1. Spark Programming: 
+Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions. Present your use case in map reduce paradigm as shown below (for word count)
 
-* Word Count
+* Word Count  
+This problem is about dealing the word count from the values from the input text file and then writing it to the output directory. 
+Algorithm:
 * Inverted Index
 * Grouping With Managers
 
-2. Secondary Sorting in Map ReduceSecondary sorting is used to sort the values in the reducer phase. Take any input of your interest and perform secondary sorting on it. 
+## 2. Secondary Sorting:
+Secondary Sorting in Map ReduceSecondary sorting is used to sort the values in the reducer phase. Take any input of your interest and perform secondary sorting on it. 
