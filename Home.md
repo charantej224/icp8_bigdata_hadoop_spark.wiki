@@ -53,7 +53,8 @@ output:
 ## 2. Secondary Sorting:   
 Secondary Sorting in Map ReduceSecondary sorting is used to sort the values in the reducer phase. Take any input of your interest and perform secondary sorting on it.  
 Algorithm:  
-algorithm reads the key values based values and then maps to the RDD using trasnformation logic map and then followed by the usage of the list to club the values with same key and then sort them out before writing to the final output. The partition logic is used as HashPartioner of value 10 (at the time of transformation) using **partionBy**.      
+algorithm reads the key values based values and then maps to the RDD using trasnformation logic map and then followed by the usage of the list to club the values with same key and then sort them out before writing to the final output. The partition logic is used as HashPartioner of value 10 (at the time of transformation) using partionBy.    
+    
 inputs:  
 ![](https://github.com/charantej224/icp8_bigdata_hadoop_spark/blob/master/images/in_secondary_Screenshot%20from%202019-10-15%2018-09-04.png)
 outputs:  
